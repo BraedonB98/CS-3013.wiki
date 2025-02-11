@@ -9,8 +9,8 @@ Download and install
 ## 2. Setup emulated device
 
 Launch virtual device manager
-![Android Studio Launch Menu](./Images/Initial%20Android%20Studio%20Setup/virtualDeviceManager.png "Android Studio Launch Menu")
+![Android Studio Launch Menu](./Images/Initial%20Android%20Studio%20Setup/androidLaunchMenu.png "Android Studio Launch Menu")
 
 Select Virtual Device Manager
 
-![Virtual Device Manager Menu](./Images/Initial%20Android%20Studio%20Setup/virtualDeviceManager.png "Virtual Device Manager Menu")
+![Virtual Device Manager Menu](./Images/Initial%20Android%20Studio%20Setup/deviceManager.png "Virtual Device Manager Menu")
