@@ -6,7 +6,19 @@ For purposes of CS-3013 we are using ladybug version of android studio code foun
 
 Download and install
 
-## 2. Setup emulated device
+## 2. New Project
+
+![Android Studio Welcome Menu](./Images/Initial%20Android%20Studio%20Setup/welcomeToAndroidStudioMenu.png "Android Studio Welcome Menu")
+
+Click new project
+
+![Android Studio Template Menu](./Images/Initial%20Android%20Studio%20Setup/newProjectTemplateSlection.png "Android Studio Template Menu")
+
+Select Empty Views Activity
+
+Then Click Next
+
+## 3. Setup emulated device
 
 #### Launch virtual device manager
 
