@@ -10,3 +10,7 @@ Download and install
 
 Launch virtual device manager
 ![Android Studio Launch Menu](./Images/Initial%20Android%20Studio%20Setup/virtualDeviceManager.png "Android Studio Launch Menu")
+
+Select Virtual Device Manager
+
+![Virtual Device Manager Menu](./Images/Initial%20Android%20Studio%20Setup/virtualDeviceManager.png "Virtual Device Manager Menu")
