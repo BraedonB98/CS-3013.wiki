@@ -8,6 +8,7 @@ Download and install
 
 ## 2. New Project
 
+In this section we will create a new project
 ![Android Studio Welcome Menu](./Images/Initial%20Android%20Studio%20Setup/welcomeToAndroidStudioMenu.png "Android Studio Welcome Menu")
 
 Click new project
@@ -18,7 +19,22 @@ Select Empty Views Activity
 
 Then Click Next
 
+![Android Studio Name Menu](./Images/Initial%20Android%20Studio%20Setup/newProjectNameMenu.png "Android Studio Name Menu")
+
+Change the name to the name of your project
+
+You can change the location the project is saved by editing the save location.
+
+Then Click Next and it will launch the project
+
 ## 3. Setup emulated device
+
+In this section we will setup an android emulator to run the new project.
+
+#### Close Created Project
+
+![Android Studio New Project](./Images/Initial%20Android%20Studio%20Setup/openedNewProject.png "Android Studio New Project")
+click the 3 bars in the top left -> file -> close project
 
 #### Launch virtual device manager
 
