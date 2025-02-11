@@ -4,7 +4,7 @@ Welcome to my mobile app development tech docs wiki where I am adding notes from
 
 ## Setup
 
-For initial android studio code and android emulator configuration see [Android-Studio-Setup.md](./Android-Studio-Setup.md)
+For initial android studio code and android emulator configuration see [Android-Studio-Setup.md](https://github.com/BraedonB98/CS-3013/wiki#setup)
 
 ## Architecture/Organization
 
@@ -16,4 +16,4 @@ For CS-3013 I have configured this repo to contain multiple projects to not clut
 
 #### Default Project Layout
 
-For project organization/file structure, and important files please reference [Default-File-Structure.md](./Default-File-Structure.md)
+For project organization/file structure, and important files please reference [Default-File-Structure.md](https://github.com/BraedonB98/CS-3013/wiki#default-project-layout)
