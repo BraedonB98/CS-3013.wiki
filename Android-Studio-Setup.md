@@ -61,3 +61,5 @@ Select which version of android you want the emulated device to run
 Then select Next
 
 Finally on the next screen select Finish
+
+It will bring you back to the virtual device manager menu, to the right of the created device you can click the play button to launch the emulator
